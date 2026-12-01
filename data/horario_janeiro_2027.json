@@ -1,0 +1,132 @@
+{
+  "instituicao": "Centro de Emprego e Formação Profissional de Faro",
+  "modalidade": "Cursos de Especialização Tecnológica - CET",
+  "designacao": "Técnico/a Especialista em Cibersegurança",
+  "codigo_financeiro": "481110E0007",
+  "codigo_administrativo": "11650885",
+  "nivel": 5,
+  "mes_ano": "janeiro 2027",
+  "horario_diario": "09:00-17:00",
+  "ucs_identificadas": [
+    "UC01486",
+    "UC01489"
+  ],
+  "dias": [
+    {
+      "data": "2027-01-01",
+      "dia_semana": "SEX",
+      "aulas": [],
+      "nota": "Feriado Nacional — Ano Novo"
+    },
+    {
+      "data": "2027-01-04",
+      "dia_semana": "SEG",
+      "aulas": [],
+      "nota": "Férias"
+    },
+    {
+      "data": "2027-01-05",
+      "dia_semana": "TER",
+      "aulas": [
+        {
+          "hora": "09:00-10:00",
+          "uc": "UC01489"
+        },
+        {
+          "hora": "10:00-11:00",
+          "uc": "UC01489"
+        },
+        {
+          "hora": "11:00-12:00",
+          "uc": "UC01489"
+        },
+        {
+          "hora": "12:00-13:00",
+          "uc": "UC01489"
+        },
+        {
+          "hora": "14:00-15:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "15:00-16:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "16:00-17:00",
+          "uc": "UC01486"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-06",
+      "dia_semana": "QUA",
+      "aulas": [
+        {
+          "hora": "10:00-11:00",
+          "uc": "UC01489"
+        },
+        {
+          "hora": "11:00-12:00",
+          "uc": "UC01489"
+        },
+        {
+          "hora": "12:00-13:00",
+          "uc": "UC01489"
+        },
+        {
+          "hora": "14:00-15:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "15:00-16:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "16:00-17:00",
+          "uc": "UC01486"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-07",
+      "dia_semana": "QUI",
+      "aulas": [
+        {
+          "hora": "09:00-10:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "10:00-11:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "11:00-12:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "12:00-13:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "14:00-15:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "15:00-16:00",
+          "uc": "UC01486"
+        },
+        {
+          "hora": "16:00-17:00",
+          "uc": "UC01486"
+        }
+      ]
+    },
+    {
+      "data": "2027-01-08",
+      "dia_semana": "SEX",
+      "aulas": [],
+      "nota": "Fim da componente teórica do curso — início da procura de estágio"
+    }
+  ]
+}
